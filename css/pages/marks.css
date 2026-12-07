@@ -1,0 +1,6 @@
+.mk{max-width:130px;text-align:center;font-weight:700}
+.sheet-foot{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;padding:1rem 1.25rem;background:var(--sand);border-top:1px solid var(--line)}
+.sheet-head{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1rem 1.25rem;border-bottom:1px solid var(--line)}
+.sheet-head h3{margin:0}
+.badge.gr{min-width:28px;justify-content:center}
+@media(max-width:640px){.mk{max-width:none;width:120px}}
